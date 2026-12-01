@@ -50,7 +50,36 @@
         url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2786.jpeg') center/cover no-repeat;
       color: white;
     }
-    .hero-content { max-width: 520px; }
+    ..hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 50px;
+  min-height: 520px;
+  background: #f5eee5;
+  color: #29211d;
+}
+
+.hero-photo {
+  min-height: 420px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-photo-one {
+  background-image: url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2786.jpeg');
+}
+
+.hero-photo-two {
+  background-image: url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2783.jpeg');
+}
+
+.hero-content {
+  max-width: 520px;
+  text-align: center;
+}
     .hero small {
       letter-spacing: 4px;
       font: 11px Arial, sans-serif;
@@ -182,12 +211,17 @@
 </nav>
 
 <div class="hero" id="home">
+    <div class="hero-photo hero-photo-one"></div>
     <div class="hero-content">
+      
     <small>THE ART OF EVERYDAY LUXURY</small>
 <h1>Curated for the love of style.</h1>
 <p>Discover timeless fashion, beautiful details and statement pieces. Your style story begins here.</p>
 <a class="gold-button" href="#collection">DISCOVER THE COLLECTION</a>
     </div>
+      </div>
+    <div class="hero-photo hero-photo-two"></div>
+  </div>
   </div>
 
   <section id="categories">
