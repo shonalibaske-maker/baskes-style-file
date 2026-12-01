@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE BASKE EDIT | A Curated World of Style</title>
+  <meta name="description" content="Discover affordable luxury fashion, accessories and lifestyle finds at THE BASKE EDIT.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #24211e;
+      background: #faf8f3;
+    }
+    header {
+      background: #faf8f3;
+      padding: 20px 6%;
+      text-align: center;
+      border-bottom: 1px solid #e8dfd1;
+    }
+    .brand {
+      font-size: clamp(25px, 5vw, 38px);
+      letter-spacing: 5px;
+      font-weight: normal;
+    }
+    .tagline {
+      font: 10px Arial, sans-serif;
+      letter-spacing: 4px;
+      margin-top: 9px;
+      color: #94784e;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding: 16px;
+      border-bottom: 1px solid #e8dfd1;
+      font: 11px Arial, sans-serif;
+      letter-spacing: 2px;
+    }
+    nav a { color: #39332c; text-decoration: none; }
+    .hero {
+      min-height: 470px;
+      padding: 90px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(20,17,15,.55), rgba(20,17,15,.08)),
+        url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800') center/cover;
+      color: white;
+    }
+    .hero-content { max-width: 520px; }
+    .hero small {
+      letter-spacing: 4px;
+      font: 11px Arial, sans-serif;
+    }
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 70px);
+      font-weight: normal;
+      line-height: 1.08;
+      margin: 20px 0;
+    }
+    .hero p { font: 14px Arial, sans-serif; line-height: 1.8; }
+    .gold-button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 15px 27px;
+      background: #c5a46b;
+      color: #17130e;
+      text-decoration: none;
+      font: 11px Arial, sans-serif;
+      letter-spacing: 2px;
+    }
+    section { padding: 65px 7%; }
+    .section-heading { text-align: center; margin-bottom: 35px; }
+    .section-heading small {
+      color: #a18454;
+      letter-spacing: 3px;
+      font: 10px Arial, sans-serif;
+    }
+    .section-heading h2 {
+      font-size: 34px;
+      font-weight: normal;
+      margin-top: 12px;
+    }
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .category {
+      min-height: 210px;
+      display: flex;
+      align-items: end;
+      padding: 22px;
+      color: white;
+      background-size: cover;
+      background-position: center;
+      text-decoration: none;
+      position: relative;
+      isolation: isolate;
+    }
+    .category::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,.55));
+      z-index: -1;
+    }
+    .category span {
+      font-size: 23px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .product { background: #fff; padding-bottom: 18px; }
+    .product img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      display: block;
+    }
+    .product h3 {
+      font-size: 18px;
+      font-weight: normal;
+      padding: 15px 14px 6px;
+    }
+    .product p {
+      font: 12px Arial, sans-serif;
+      color: #8c7656;
+      padding: 0 14px;
+    }
+    .story {
+      background: #eee7dc;
+      text-align: center;
+    }
+    .story p {
+      max-width: 620px;
+      margin: 18px auto 0;
+      font: 14px/1.9 Arial, sans-serif;
+      color: #5e554a;
+    }
+    footer {
+      background: #201d19;
+      color: #eee6d9;
+      text-align: center;
+      padding: 38px 15px;
+    }
+    footer p {
+      font: 11px Arial, sans-serif;
+      letter-spacing: 1px;
+      margin-top: 12px;
+      color: #c5b69f;
+    }
+    @media(max-width:650px) {
+      nav { gap: 15px; }
+      .categories, .products { grid-template-columns: repeat(2, 1fr); }
+      .category { min-height: 170px; }
+      section { padding: 48px 5%; }
+      .hero { min-height: 400px; }
+    }
+    @media(max-width:400px) {
+      .categories, .products { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">THE BASKE EDIT</div>
+  <div class="tagline">A CURATED WORLD OF STYLE</div>
+</header>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#categories">CATEGORIES</a>
+  <a href="#collection">COLLECTION</a>
+  <a href="#about">OUR STORY</a>
+</nav>
+
+<main>
+  <div class="hero" id="home">
+    <div class="hero-content">
+      <small>STYLE • ELEGANCE • INDIVIDUALITY</small>
+      <h1>Luxury is in the details.</h1>
+      <p>Discover a curated world of fashion and lifestyle, thoughtfully selected for your everyday elegance.</p>
+      <a class="gold-button" href="#collection">EXPLORE THE EDIT</a>
+    </div>
+  </div>
+
+  <section id="categories">
+    <div class="section-heading">
+      <small>DISCOVER YOUR STYLE</small>
+      <h2>Shop by Category</h2>
+    </div>
+    <div class="categories">
+      <a class="category" style="background-image:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700')" href="#collection"><span>Fashion</span></a>
+      <a class="category" style="background-image:url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700')" href="#collection"><span>Jewellery</span></a>
+      <a class="category" style="background-image:url('https://images.unsplash.com/photo-1541643600914-78b084683601?w=700')" href="#collection"><span>Beauty</span></a>
+      <a class="category" style="background-image:url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700')" href="#collection"><span>Bags</span></a>
+      <a class="category" style="background-image:url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700')" href="#collection"><span>Accessories</span></a>
+      <a class="category" style="background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700')" href="#collection"><span>Lifestyle</span></a>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="section-heading">
+      <small>HANDPICKED FOR YOU</small>
+      <h2>The Collection</h2>
+    </div>
+    <div class="products">
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Elegant fashion look">
+        <h3>Timeless Fashion</h3>
+        <p>Discover the collection</p>
+      </article>
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700" alt="Gold jewellery">
+        <h3>Everyday Elegance</h3>
+        <p>Discover the collection</p>
+      </article>
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Designer style handbag">
+        <h3>The Perfect Bag</h3>
+        <p>Discover the collection</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="story" id="about">
+    <div class="section-heading">
+      <small>THE BRAND</small>
+      <h2>Curated for the Love of Style</h2>
+    </div>
+    <p>THE BASKE EDIT celebrates personal style through a thoughtful mix of fashion, beauty and lifestyle finds. Our vision is simple: make everyday luxury feel closer, more personal and accessible.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="brand">THE BASKE EDIT</div>
+  <p>A CURATED WORLD OF STYLE</p>
+  <p>© 2026 THE BASKE EDIT. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>
