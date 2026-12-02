@@ -149,18 +149,55 @@
       grid-template-columns: repeat(3, 1fr);
       gap: 22px;
     }
-    .product { background: #fff; padding-bottom: 18px; }
-    .product img {
-      width: 100%;
-      aspect-ratio: 3/4;
-      object-fit: cover;
-      display: block;
-    }
-    .product h3 {
-      font-size: 18px;
-      font-weight: normal;
-      padding: 15px 14px 6px;
-    }
+  .product {
+  background: #fff;
+  padding-bottom: 22px;
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info {
+  padding: 18px 14px;
+}
+
+.product-category {
+  font: 10px Arial, sans-serif;
+  letter-spacing: 2px;
+  color: #a18454;
+}
+
+.product h3 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: normal;
+  padding: 10px 0;
+}
+
+.product-price {
+  font: 13px Arial, sans-serif;
+  color: #6b6258;
+  margin-bottom: 18px;
+}
+
+.shop-button {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #c5a46b;
+  color: #17130e;
+  text-decoration: none;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 2px;
+}
     .product p {
       font: 12px Arial, sans-serif;
       color: #8c7656;
@@ -266,29 +303,45 @@
   </div>
 </section>
 
-  <section id="collection">
-    <div class="section-heading">
-      <small>HANDPICKED FOR YOU</small>
-      <h2>The Collection</h2>
-    </div>
-    <div class="products">
-      <article class="product">
-        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Elegant fashion look">
+<section id="collection">
+  <div class="section-heading">
+    <small>HANDPICKED FOR YOU</small>
+    <h2>The Edit</h2>
+    <p>Beautiful finds, thoughtfully selected.</p>
+  </div>
+
+  <div class="products">
+    <article class="product">
+      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Elegant fashion look">
+      <div class="product-info">
+        <p class="product-category">FASHION</p>
         <h3>Timeless Fashion</h3>
-        <p>Discover the collection</p>
-      </article>
-      <article class="product">
-        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700" alt="Gold jewellery">
+        <p class="product-price">Price coming soon</p>
+        <a href="#collection" class="shop-button">ADD TO BAG</a>
+      </div>
+    </article>
+
+    <article class="product">
+      <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700" alt="Gold jewellery">
+      <div class="product-info">
+        <p class="product-category">JEWELLERY</p>
         <h3>Everyday Elegance</h3>
-        <p>Discover the collection</p>
-      </article>
-      <article class="product">
-        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Designer style handbag">
+        <p class="product-price">Price coming soon</p>
+        <a href="#collection" class="shop-button">ADD TO BAG</a>
+      </div>
+    </article>
+
+    <article class="product">
+      <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Elegant handbag">
+      <div class="product-info">
+        <p class="product-category">ACCESSORIES</p>
         <h3>The Perfect Bag</h3>
-        <p>Discover the collection</p>
-      </article>
-    </div>
-  </section>
+        <p class="product-price">Price coming soon</p>
+        <a href="#collection" class="shop-button">ADD TO BAG</a>
+      </div>
+    </article>
+  </div>
+</section>
 
   <section class="story" id="about">
     <div class="section-heading">
