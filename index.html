@@ -1,34 +1,41 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BASKE’S STYLE FILE | A Curated World of Style</title>
+  <title>BASKE’S STYLE FILE | Fashion, Beauty &amp; Lifestyle</title>
   <meta name="description" content="Discover curated fashion, beauty, accessories and lifestyle finds at BASKE’S STYLE FILE.">
+
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       font-family: Georgia, 'Times New Roman', serif;
       color: #24211e;
       background: #faf8f3;
     }
+
     header {
       background: #faf8f3;
       padding: 20px 6%;
       text-align: center;
       border-bottom: 1px solid #e8dfd1;
     }
+
     .brand {
       font-size: clamp(25px, 5vw, 38px);
       letter-spacing: 5px;
       font-weight: normal;
     }
+
     .tagline {
       font: 10px Arial, sans-serif;
       letter-spacing: 4px;
       margin-top: 9px;
       color: #94784e;
     }
+
     nav {
       display: flex;
       justify-content: center;
@@ -39,45 +46,54 @@
       font: 11px Arial, sans-serif;
       letter-spacing: 2px;
     }
-    nav a { color: #39332c; text-decoration: none; }
 
-.hero {
-  display: grid;
-  grid-template-columns: 1fr 1.1fr;
-  align-items: center;
-  gap: 24px;
-  padding: 45px 5%;
-  min-height: 560px;
-  background: #f8f4ee;
-  color: #29211d;
-  overflow: hidden;
-}
+    nav a {
+      color: #39332c;
+      text-decoration: none;
+    }
 
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      align-items: center;
+      gap: 24px;
+      padding: 45px 5%;
+      min-height: 560px;
+      background: #f8f4ee;
+      color: #29211d;
+      overflow: hidden;
+    }
 
-.hero-photo {
-  width: 100%;
-  height: 600px;
-  background-size: contain;
-  background-position: center;
-  background-repeat: no-repeat;
-  filter: brightness(1.12);
-}
-.hero-photo-one {
-  background-image: url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2788.jpeg');
-}
+    .hero-photo {
+      width: 100%;
+      height: 600px;
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      filter: brightness(1.12);
+    }
 
+    .hero-photo-one {
+      background-image: url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2788.jpeg');
+    }
 
     .hero small {
       letter-spacing: 4px;
       font: 11px Arial, sans-serif;
     }
+
     .hero h1 {
       font-size: clamp(42px, 7vw, 70px);
       font-weight: normal;
       line-height: 1.08;
       margin: 20px 0;
     }
-    .hero p { font: 14px Arial, sans-serif; line-height: 1.8; }
+
+    .hero p {
+      font: 14px Arial, sans-serif;
+      line-height: 1.8;
+    }
+
     .gold-button {
       display: inline-block;
       margin-top: 28px;
@@ -88,43 +104,60 @@
       font: 11px Arial, sans-serif;
       letter-spacing: 2px;
     }
-    section { padding: 65px 7%; }
-    .section-heading { text-align: center; margin-bottom: 35px; }
+
+    section {
+      padding: 65px 7%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
     .section-heading small {
       color: #a18454;
       letter-spacing: 3px;
       font: 10px Arial, sans-serif;
     }
+
     .section-heading h2 {
       font-size: 34px;
       font-weight: normal;
       margin-top: 12px;
     }
+
+    .section-heading p {
+      margin-top: 12px;
+      font: 13px Arial, sans-serif;
+    }
+
     .categories {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 18px;
     }
-  .category {
-  height: 600px;
-  display: flex;
-  align-items: end;
-  padding: 25px;
-  color: white;
-  background-size: contain;
-background-repeat: no-repeat;
-background-color: #f8f4ee;
-  background-position: center;
-  text-decoration: none;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  transition: transform 0.4s ease;
-}
 
-.category:hover {
-  transform: translateY(-5px);
-}
+    .category {
+      height: 600px;
+      display: flex;
+      align-items: end;
+      padding: 25px;
+      color: white;
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-color: #f8f4ee;
+      background-position: center;
+      text-decoration: none;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      transition: transform 0.4s ease;
+    }
+
+    .category:hover {
+      transform: translateY(-5px);
+    }
+
     .category::before {
       content: "";
       position: absolute;
@@ -132,127 +165,142 @@ background-color: #f8f4ee;
       background: linear-gradient(transparent, rgba(0,0,0,.55));
       z-index: -1;
     }
-   .category span {
-  font-family: Georgia, serif;
-  font-size: 27px;
-  font-weight: normal;
-  letter-spacing: 1px;
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-}
 
-.category span small {
-  font: 10px Arial, sans-serif;
-  letter-spacing: 2px;
-}
+    .category span {
+      font-family: Georgia, serif;
+      font-size: 27px;
+      font-weight: normal;
+      letter-spacing: 1px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
     }
+
+    .category span small {
+      font: 10px Arial, sans-serif;
+      letter-spacing: 2px;
+    }
+
     .products {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 22px;
     }
-  .product {
-  background: #fff;
-  padding-bottom: 22px;
-  transition: transform 0.3s ease;
-}
 
-.product:hover {
-  transform: translateY(-5px);
-}
+    .product {
+      background: #fff;
+      padding-bottom: 22px;
+      transition: transform 0.3s ease;
+    }
 
-.product img {
-  width: 100%;
-  aspect-ratio: 3/4;
-  object-fit: cover;
-  display: block;
-}
+    .product:hover {
+      transform: translateY(-5px);
+    }
 
-.product-info {
-  padding: 18px 14px;
-}
+    .product img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      display: block;
+    }
 
-.product-category {
-  font: 10px Arial, sans-serif;
-  letter-spacing: 2px;
-  color: #a18454;
-}
+    .product-info {
+      padding: 18px 14px;
+    }
 
-.product h3 {
-  font-family: Georgia, serif;
-  font-size: 21px;
-  font-weight: normal;
-  padding: 10px 0;
-}
+    .product-category {
+      font: 10px Arial, sans-serif;
+      letter-spacing: 2px;
+      color: #a18454;
+    }
 
-.product-price {
-  font: 13px Arial, sans-serif;
-  color: #6b6258;
-  margin-bottom: 18px;
-}
+    .product h3 {
+      font-family: Georgia, serif;
+      font-size: 21px;
+      font-weight: normal;
+      padding: 10px 0;
+    }
 
-.shop-button {
-  display: inline-block;
-  padding: 12px 18px;
-  background: #c5a46b;
-  color: #17130e;
-  text-decoration: none;
-  font: 10px Arial, sans-serif;
-  letter-spacing: 2px;
-}
+    .product-price {
+      font: 13px Arial, sans-serif;
+      color: #6b6258;
+      margin-bottom: 18px;
+    }
+
+    .shop-button {
+      display: inline-block;
+      padding: 12px 18px;
+      background: #c5a46b;
+      color: #17130e;
+      text-decoration: none;
+      font: 10px Arial, sans-serif;
+      letter-spacing: 2px;
+    }
+
     .product p {
       font: 12px Arial, sans-serif;
       color: #8c7656;
       padding: 0 14px;
     }
+
     .story {
       background: #eee7dc;
       text-align: center;
     }
+
     .story p {
       max-width: 620px;
       margin: 18px auto 0;
       font: 14px/1.9 Arial, sans-serif;
       color: #5e554a;
     }
+
     footer {
       background: #201d19;
       color: #eee6d9;
       text-align: center;
       padding: 38px 15px;
     }
+
     footer p {
       font: 11px Arial, sans-serif;
       letter-spacing: 1px;
       margin-top: 12px;
       color: #c5b69f;
     }
-@media(max-width:650px) {
-  nav { gap: 15px; }
-  .categories, .products {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .category { min-height: 190px; }
-  .category span { font-size: 21px; }
-  section { padding: 48px 5%; }
-  .hero {
-    min-height: 400px;
-    grid-template-columns: 1fr;
-  }
-  .hero-photo { height: 350px; }
-}
+
+    @media(max-width:650px) {
+      nav { gap: 15px; }
+
+      .categories, .products {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .category { min-height: 190px; }
+      .category span { font-size: 21px; }
+      section { padding: 48px 5%; }
+
+      .hero {
+        min-height: 400px;
+        grid-template-columns: 1fr;
+      }
+
+      .hero-photo { height: 350px; }
     }
+
     @media(max-width:400px) {
-      .categories, .products { grid-template-columns: 1fr; }
+      .categories, .products {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
+
 <body>
 
 <header>
   <div class="brand">BASKE’S STYLE FILE</div>
-  <div class="tagline">YOUR CURATED WORLD OF FASHION, BEAUTY & LIFESTYLE</div>
+  <div class="tagline">YOUR CURATED WORLD OF FASHION, BEAUTY &amp; LIFESTYLE</div>
 </header>
 
 <nav>
@@ -261,114 +309,163 @@ background-color: #f8f4ee;
   <a href="#collection">COLLECTION</a>
   <a href="#about">OUR STORY</a>
 </nav>
-   <main>
+
+<main>
+
   <div class="hero" id="home">
     <div class="hero-photo hero-photo-one"></div>
+
     <div class="hero-content">
       <small>THE ART OF EVERYDAY LUXURY</small>
       <h1>Curated for the love of style.</h1>
       <p>Discover timeless fashion, beautiful details and statement pieces. Your style story begins here.</p>
       <a class="gold-button" href="#collection">DISCOVER THE COLLECTION</a>
     </div>
+  </div>
+
+  <section style="padding: 55px 5%; background: #f8f4ee;">
+    <div class="section-heading">
+      <small>BASKE’S STYLE FILE</small>
+      <h2>Our Style Story</h2>
+      <p>A little inspiration, a lot of style.</p>
     </div>
- <section style="padding: 55px 5%; background: #f8f4ee;">
-  <div class="section-heading">
-    <small>THE BASKE EDIT</small>
-    <h2>Our Style Story</h2>
-    <p>A little inspiration, a lot of style.</p>
-  </div>
 
-  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
-    <img src="https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2786.jpeg" alt="THE BASKE EDIT fashion look" style="width: 100%; height: 420px; object-fit: contain; background: #f8f4ee;>
-    <img src="https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2794.jpeg>
-  </div>
-</section> 
-<section id="categories">
-  <div class="section-heading">
-    <small>DISCOVER YOUR STYLE</small>
-    <h2>Explore THE BASKE EDIT</h2>
-    <p>Find something beautiful for every part of your life.</p>
-  </div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+      <img
+        src="https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2786.jpeg"
+        alt="BASKE’S STYLE FILE fashion look"
+        style="width: 100%; height: 420px; object-fit: contain; background: #f8f4ee;"
+      >
 
-  <div class="categories">
-    <a class="category" href="#collection" style="background-image:url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2786%20(1).jpeg')">
-      <span>Fashion <small>EXPLORE STYLE</small></span>
-    </a>
+      <img
+        src="https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2794.jpeg"
+        alt="Fashion and lifestyle inspiration"
+        style="width: 100%; height: 420px; object-fit: contain; background: #f8f4ee;"
+      >
+    </div>
+  </section>
 
-    <a class="category" href="#collection" style="background-image:url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=900')">
-      <span>Jewellery <small>DISCOVER DETAILS</small></span>
-    </a>
+  <section id="categories">
+    <div class="section-heading">
+      <small>DISCOVER YOUR STYLE</small>
+      <h2>Explore BASKE’S STYLE FILE</h2>
+      <p>Find something beautiful for every part of your life.</p>
+    </div>
 
-    <a class="category" href="#collection" style="background-image:url('https://images.unsplash.com/photo-1541643600914-78b084683601?w=900')">
-      <span>Beauty <small>SHOP BEAUTY</small></span>
-    </a>
+    <div class="categories">
 
-    <a class="category" href="#collection" style="background-image:url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=900')">
-      <span>Bags <small>FIND YOUR FAVOURITE</small></span>
-    </a>
-<a class="category" href="#collection" style="background-image:url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2796.jpeg')">
-      <span>Accessories <small>COMPLETE YOUR LOOK</small></span>
-    </a>
+      <a class="category" href="#collection"
+        style="background-image:url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2786%20(1).jpeg')">
+        <span>Fashion <small>EXPLORE STYLE</small></span>
+      </a>
 
-    <a class="category" href="#collection" style="background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900')">
-      <span>Lifestyle <small>INSPIRE YOUR SPACE</small></span>
-    </a>
-  </div>
-</section>
+      <a class="category" href="#collection"
+        style="background-image:url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=900')">
+        <span>Jewellery <small>DISCOVER DETAILS</small></span>
+      </a>
 
-<section id="collection">
-  <div class="section-heading">
-    <small>HANDPICKED FOR YOU</small>
-    <h2>The Edit</h2>
-    <p>Beautiful finds, thoughtfully selected.</p>
-  </div>
+      <a class="category" href="#collection"
+        style="background-image:url('https://images.unsplash.com/photo-1541643600914-78b084683601?w=900')">
+        <span>Beauty <small>SHOP BEAUTY</small></span>
+      </a>
 
-  <div class="products">
-    <article class="product">
-      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Elegant fashion look">
-      <div class="product-info">
-        <p class="product-category">FASHION</p>
-        <h3>Timeless Fashion</h3>
-        <p class="product-price">Price coming soon</p>
-        <a href="#collection" class="shop-button">ADD TO BAG</a>
-      </div>
-    </article>
+      <a class="category" href="#collection"
+        style="background-image:url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=900')">
+        <span>Bags <small>FIND YOUR FAVOURITE</small></span>
+      </a>
 
-    <article class="product">
-      <img src="https://<img src="https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2801.jpeg" alt="THE BASKE EDIT jewellery">
-      <div class="product-info">
-        <p class="product-category">JEWELLERY</p>
-        <h3>Everyday Elegance</h3>
-        <p class="product-price">Price coming soon</p>
-        <a href="https://www.amazon.in/Yellow-Chimes-American-Jewellery-Authentic/dp/B09M3Q9G6R?crid=1KN3X0G82V377&dib=eyJ2IjoiMSJ9.jnJK0jjgU3MJJYlOTTpR1WFektsl5Xl_1zNCU81qtCi983ysQs2RD0srQloZDYwdisDjrNbgtO3YeKdqnn0uCyc7ETpr4h7N796J5I-vIdLMJw6kqtdFJDgx6x67KRfPKXeQMGNhk93-PvLxxegLrX9azr4DawI0vxa0hZaAz1MB3J0l6El1QugBVpkpHgjOGkafeXVsY5IBXEqsGdLK_RSzb8_bZr_kPWghrl3Ii13QHqnY0h6UeJspxoUd-rsLTgu6EOtNHxRXK7buhCrR13yfYvar1XSrLAbQjcvFzkw.YDaTBqhJ7YHBt_E2AOEQP5KktR3kcLeApv9tObQslGQ&dib_tag=se&keywords=diamond+necklace&qid=1796203402&sprefix=diamond+neckla%2Caps%2C356&sr=8-2-spons&aref=zD8eIHNqqh&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll2&tag=pocketboostfi-21&linkId=27da58a1fdd486c1cbe41261375d7a8d&ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
-      </div>
-    </article>
+      <a class="category" href="#collection"
+        style="background-image:url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2796.jpeg')">
+        <span>Accessories <small>COMPLETE YOUR LOOK</small></span>
+      </a>
 
-    <article class="product">
-      <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Elegant handbag">
-      <div class="product-info">
-        <p class="product-category">ACCESSORIES</p>
-        <h3>The Perfect Bag</h3>
-        <p class="product-price">Price coming soon</p>
-        <a href="#collection" class="shop-button">ADD TO BAG</a>
-      </div>
-    </article>
-  </div>
-</section>
+      <a class="category" href="#collection"
+        style="background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900')">
+        <span>Lifestyle <small>INSPIRE YOUR SPACE</small></span>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="section-heading">
+      <small>HANDPICKED FOR YOU</small>
+      <h2>The Style Files</h2>
+      <p>Beautiful finds, thoughtfully selected.</p>
+    </div>
+
+    <div class="products">
+
+      <article class="product">
+        <img
+          src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700"
+          alt="Elegant fashion look"
+        >
+
+        <div class="product-info">
+          <p class="product-category">FASHION</p>
+          <h3>Timeless Fashion</h3>
+          <p class="product-price">Price coming soon</p>
+          <a href="#collection" class="shop-button">ADD TO BAG</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img
+          src="https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2801.jpeg"
+          alt="BASKE’S STYLE FILE jewellery"
+        >
+
+        <div class="product-info">
+          <p class="product-category">JEWELLERY</p>
+          <h3>Everyday Elegance</h3>
+          <p class="product-price">Price coming soon</p>
+
+          <a
+            href="https://www.amazon.in/Yellow-Chimes-American-Jewellery-Authentic/dp/B09M3Q9G6R?crid=1KN3X0G82V377&dib=eyJ2IjoiMSJ9.jnJK0jjgU3MJJYlOTTpR1WFektsl5Xl_1zNCU81qtCi983ysQs2RD0srQloZDYwdisDjrNbgtO3YeKdqnn0uCyc7ETpr4h7N796J5I-vIdLMJw6kqtdFJDgx6x67KRfPKXeQMGNhk93-PvLxxegLrX9azr4DawI0vxa0hZaAz1MB3J0l6El1QugBVpkpHgjOGkafeXVsY5IBXEqsGdLK_RSzb8_bZr_kPWghrl3Ii13QHqnY0h6UeJspxoUd-rsLTgu6EOtNHxRXK7buhCrR13yfYvar1XSrLAbQjcvFzkw.YDaTBqhJ7YHBt_E2AOEQP5KktR3kcLeApv9tObQslGQ&dib_tag=se&keywords=diamond+necklace&qid=1796203402&sprefix=diamond+neckla%2Caps%2C356&sr=8-2-spons&aref=zD8eIHNqqh&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll2&tag=pocketboostfi-21&linkId=27da58a1fdd486c1cbe41261375d7a8d&ref_=as_li_ss_tl"
+            class="shop-button"
+            target="_blank"
+            rel="nofollow sponsored noopener"
+          >SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <img
+          src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700"
+          alt="Elegant handbag"
+        >
+
+        <div class="product-info">
+          <p class="product-category">ACCESSORIES</p>
+          <h3>The Perfect Bag</h3>
+          <p class="product-price">Price coming soon</p>
+          <a href="#collection" class="shop-button">ADD TO BAG</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
 
   <section class="story" id="about">
     <div class="section-heading">
       <small>THE BRAND</small>
       <h2>Curated for the Love of Style</h2>
     </div>
-    <p>THE BASKE EDIT celebrates personal style through a thoughtful mix of fashion, beauty and lifestyle finds. Our vision is simple: make everyday luxury feel closer, more personal and accessible.</p>
+
+    <p>
+      BASKE’S STYLE FILE celebrates personal style through a thoughtful mix
+      of fashion, beauty and lifestyle finds. Our vision is simple: make
+      everyday style feel more personal, inspiring and accessible.
+    </p>
   </section>
+
 </main>
 
 <footer>
-  <div class="brand">THE BASKE EDIT</div>
-  <p>A CURATED WORLD OF STYLE</p>
-  <p>© 2026 THE BASKE EDIT. ALL RIGHTS RESERVED.</p>
+  <div class="brand">BASKE’S STYLE FILE</div>
+  <p>YOUR CURATED WORLD OF FASHION, BEAUTY &amp; LIFESTYLE</p>
+  <p>© 2026 BASKE’S STYLE FILE. ALL RIGHTS RESERVED.</p>
 </footer>
 
 </body>
