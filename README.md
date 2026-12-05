@@ -1,2 +1,2 @@
-# the-baske-edit
-THE BASKE EDIT – A Curated World of Style
+# BASKE’S STYLE FILE
+Your Curated World of Fashion, Beauty & Lifestyle
