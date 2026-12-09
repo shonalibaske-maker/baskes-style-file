@@ -74,9 +74,9 @@
       filter: brightness(1.12);
     }
 
-   .hero-photo-one {
-  background-image: url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2788.jpeg');
-}
+    .hero-photo-one {
+      background-image: url('https://worzkjfyfxnzxhvrpyap.supabase.co/storage/v1/object/public/product-images/IMG_2786%20(1)%20(1).jpeg');
+    }
 
     .hero small {
       letter-spacing: 4px;
@@ -336,6 +336,137 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* BASKE'S STYLE FILE — festive gift edit */
+    .christmas-banner {
+      position: relative;
+      overflow: hidden;
+      max-width: 1180px;
+      margin: 55px auto 25px;
+      padding: 58px 24px;
+      text-align: center;
+      color: #653d3b;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(255,255,255,.85) 0 3px, transparent 4px),
+        radial-gradient(circle at 85% 75%, rgba(255,255,255,.8) 0 4px, transparent 5px),
+        linear-gradient(135deg, #f8e9e4, #fff8f0 48%, #f1dfd6);
+      border: 1px solid #e7d2c7;
+      box-shadow: 0 12px 35px rgba(91, 54, 43, .08);
+    }
+    .christmas-banner::before,
+    .christmas-banner::after {
+      content: "✦  ✧  🎀  ✧  ✦";
+      display: block;
+      color: #b17a72;
+      font-size: 18px;
+      letter-spacing: 9px;
+      margin: 0 0 15px;
+    }
+    .christmas-banner::after { margin: 18px 0 0; }
+    .christmas-kicker {
+      font: 10px Arial, sans-serif;
+      letter-spacing: 4px;
+      color: #a45c53;
+      text-transform: uppercase;
+    }
+    .christmas-banner h2 {
+      font: normal clamp(34px, 6vw, 62px)/1.08 Georgia, serif;
+      margin: 14px 0 8px;
+      letter-spacing: 1px;
+    }
+    .christmas-banner h3 {
+      font: normal clamp(18px, 3vw, 28px) Georgia, serif;
+      margin: 12px 0;
+      letter-spacing: 1px;
+    }
+    .christmas-banner p {
+      font: 13px/1.8 Arial, sans-serif;
+      color: #815d59;
+      margin: 12px auto 22px;
+    }
+    .christmas-cta {
+      display: inline-block;
+      padding: 15px 25px;
+      background: #9b5650;
+      color: #fffaf5;
+      text-decoration: none;
+      font: 11px Arial, sans-serif;
+      letter-spacing: 2px;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .christmas-cta:hover { background: #75413d; transform: translateY(-2px); }
+    .christmas-note {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      text-align: center;
+      font: 11px/1.7 Arial, sans-serif;
+      color: #76665d;
+    }
+    .christmas-products {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .christmas-product {
+      background: #fff;
+      border: 1px solid #eee5dc;
+      text-align: center;
+      padding-bottom: 20px;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .christmas-product:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(61, 42, 32, .09);
+    }
+    .christmas-art {
+      min-height: 225px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(255,255,255,.9) 0 2px, transparent 3px),
+        radial-gradient(circle at 82% 72%, rgba(255,255,255,.8) 0 3px, transparent 4px),
+        linear-gradient(145deg, #f7e9e3, #f9f4e9 55%, #ead8cf);
+      color: #9b625b;
+      font-size: 66px;
+    }
+    .christmas-product-info { padding: 17px 16px 0; }
+    .christmas-product .product-category {
+      color: #a45c53;
+      font: 9px Arial, sans-serif;
+      letter-spacing: 2px;
+    }
+    .christmas-product h3 {
+      min-height: 54px;
+      padding: 9px 0 12px;
+      font: normal 19px/1.35 Georgia, serif;
+      color: #302722;
+    }
+    .christmas-product .product-note {
+      min-height: 28px;
+      padding: 0 4px 14px;
+      color: #8b786d;
+      font: 10px/1.5 Arial, sans-serif;
+    }
+    .christmas-product .shop-button {
+      background: #c5a46b;
+      color: #17130e;
+    }
+    .christmas-disclosure {
+      margin: 28px auto 0;
+      max-width: 760px;
+      text-align: center;
+      color: #74685f;
+      font: 10px/1.7 Arial, sans-serif;
+    }
+    @media(max-width: 800px) {
+      .christmas-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media(max-width: 480px) {
+      .christmas-products { grid-template-columns: 1fr; }
+      .christmas-art { min-height: 200px; }
+      .christmas-banner { margin: 35px 5% 20px; padding: 42px 18px; }
+    }
+
   </style>
 </head>
 
@@ -357,6 +488,7 @@
   <a href="#home">HOME</a>
   <a href="#categories">CATEGORIES</a>
   <a href="#collection">COLLECTION</a>
+  <a href="#christmas-gifts">CHRISTMAS GIFTS</a>
   <a href="#about">OUR STORY</a>
 </nav>
 
@@ -435,6 +567,185 @@
       </a>
 
     </div>
+  </section>
+
+
+  <section id="christmas-gifts" style="padding-top: 35px;">
+    <div class="christmas-banner">
+      <div class="christmas-kicker">BASKE’S STYLE FILE · THE FESTIVE FINDS</div>
+      <h2>OH DEER…</h2>
+      <h3>POOKIES, YOUR CHRISTMAS CART STARTS HERE!</h3>
+      <p>GIFTING BUT MAKE IT CHRISTMASSY ✨<br>Too cute to skip. Too pretty not to gift.</p>
+      <a class="christmas-cta" href="#christmas-gift-products">SHOP CUTE CHRISTMAS GIFTS →</a>
+      <div class="christmas-kicker" style="margin-top:20px;">A LITTLE MAGIC, A LOT OF CUTENESS</div>
+    </div>
+
+    <div class="section-heading">
+      <small>CURATED WITH LOVE · WRAPPED IN CHRISTMAS MAGIC</small>
+      <h2>Christmas Gift Finds</h2>
+      <p>Little surprises and festive favourites for your people.</p>
+    </div>
+
+    <p class="christmas-note">
+      Tap SHOP NOW to view each item on Amazon. Product prices and availability may change.
+    </p>
+
+    <div class="christmas-products" id="christmas-gift-products">
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">☕</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0G8KY6PRC</p>
+          <h3>Beyond Homes Christmas Ceramic Gifting Cups</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/Beyond-Homes-Christmas-Ceramic-Gifting/dp/B0G8KY6PRC?dib=eyJ2IjoiMSJ9.277RLB_DXSMVEu5Z4uYbpT2olE_HAY4QH64yJKWnS7FcjWC-04lgg_G_Cx7NZdPetnz9B9DVEwwe-hSj9ihiQQ.HmIs-nDyHbJO5MIMPMWHM13zgpG4c_4Wk9LhcFo4YKw&amp;dib_tag=se&amp;keywords=aesthetic%2Bchristmas%2Bcups%2Bset&amp;qid=1796851434&amp;sr=8-49-spons&amp;xpid=3YlGNIJ7Pt2_7&amp;aref=soraYq49re&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9hdGZfbmV4dA&amp;th=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=72bb0b791b62d6addc3952b0d395fc3c&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🎀</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0HPPBN2TL</p>
+          <h3>Aesthetic Gift for Girlfriend</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/Beautiful-Aesthetic-Girlfriend-Valentines-Anniversary/dp/B0HPPBN2TL?dib=eyJ2IjoiMSJ9.IliRJLnBNsVPhZf1zQJnKjMGRBd-VZ7orz-c_Sdh5w_GK3PsiimMdStI8SZ8Ws9HDPniVJYXetX05I3hveLkTn1FhsPojWbtfOEyvv-y68wkaClAShtUO2_or1Xlso8LXV7wq6nwg68NQY59kd4I79DdI2Q3o22CbdduwxHa4p3IvylKZL1GZMQ67qwU2_Q5MOXfbDCFbhyknH4ByAfIjJMKI4cNFOjXM2R8yIIIe66tR1nqM8RU7k8JbJY4KhYuIO5faxCh7zJaNLd0SA5DfpelT5WW4F0XQEZBKyacMcY.hL2BDL9OHZeqHV_MFIQ-JPiLQ3fKhAr17tMuH3RRGdg&amp;dib_tag=se&amp;keywords=aesthetic+christmas+cups+set&amp;qid=1796851434&amp;sr=8-71&amp;xpid=3YlGNIJ7Pt2_7&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=69701d3d94ab41e9f8c7f05caac40e0a&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🎄</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0DP9RFF7B</p>
+          <h3>Khakee Christmas Printed Handcrafted Cups</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/Khakee-Christmas-Printed-Handcrafted-Cups/dp/B0DP9RFF7B?dib=eyJ2IjoiMSJ9.IliRJLnBNsVPhZf1zQJnKjMGRBd-VZ7orz-c_Sdh5w_GK3PsiimMdStI8SZ8Ws9HDPniVJYXetX05I3hveLkTn1FhsPojWbtfOEyvv-y68wkaClAShtUO2_or1Xlso8LXV7wq6nwg68NQY59kd4I79DdI2Q3o22CbdduwxHa4p3IvylKZL1GZMQ67qwU2_Q5MOXfbDCFbhyknH4ByAfIjJMKI4cNFOjXM2R8yIIIe66tR1nqM8RU7k8JbJY4KhYuIO5faxCh7zJaNLd0SA5DfpelT5WW4F0XQEZBKyacMcY.hL2BDL9OHZeqHV_MFIQ-JPiLQ3fKhAr17tMuH3RRGdg&amp;dib_tag=se&amp;keywords=aesthetic+christmas+cups+set&amp;qid=1796851434&amp;sr=77&amp;xpid=3YlGNIJ7Pt2_7&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=ae94d976ddb19f382d1821072b5392b6&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🥤</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0HQ324DNS</p>
+          <h3>Aesthetic Reusable Tumblers</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/Aesthetic-Tumblers-Reusable-Microwave-Dishwasher/dp/B0HQ324DNS?dib=eyJ2IjoiMSJ9.IliRJLnBNsVPhZf1zQJnKjMGRBd-VZ7orz-c_Sdh5w_GK3PsiimMdStI8SZ8Ws9HDPniVJYXetX05I3hveLkTn1FhsPojWbtfOEyvv-y68wkaClAShtUO2_or1Xlso8LXV7wq6nwg68NQY59kd4I79DdI2Q3o22CbdduwxHa4p3IvylKZL1GZMQ67qwU2_Q5MOXfbDCFbhyknH4ByAfIjJMKI4cNFOjXM2R8yIIIe66tR1nqM8RU7k8JbJY4KhYuIO5faxCh7zJaNLd0SA5DfpelT5WW4F0XQEZBKyacMcY.hL2BDL9OHZeqHV_MFIQ-JPiLQ3fKhAr17tMuH3RRGdg&amp;dib_tag=se&amp;keywords=aesthetic%2Bchristmas%2Bcups%2Bset&amp;qid=1796851434&amp;sr=83&amp;xpid=3YlGNIJ7Pt2_7&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=3487cd5a6ef66fb2a660f3fe479c762b&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">❤️</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0FRXMRD35</p>
+          <h3>Aesthetic Microwave-Friendly Gift Cup</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/Microwave-Aesthetic-Christmas-Anniversary-Valentine/dp/B0FRXMRD35?dib=eyJ2IjoiMSJ9.IliRJLnBNsVPhZf1zQJnKjMGRBd-VZ7orz-c_Sdh5w_GK3PsiimMdStI8SZ8Ws9HDPniVJYXetX05I3hveLkTn1FhsPojWbtfOEyvv-y68wkaClAShtUO2_or1Xlso8LXV7wq6nwg68NQY59kd4I79DdI2Q3o22CbdduwxHa4p3IvylKZL1GZMQ67qwU2_Q5MOXfbDCFbhyknH4ByAfIjJMKI4cNFOjXM2R8yIIIe66tR1nqM8RU7k8JbJY4KhYuIO5faxCh7zJaNLd0SA5DfpelT5WW4F0XQEZBKyacMcY.hL2BDL9OHZeqHV_MFIQ-JPiLQ3fKhAr17tMuH3RRGdg&amp;dib_tag=se&amp;keywords=aesthetic%2Bchristmas%2Bcups%2Bset&amp;qid=1796851434&amp;sr=92&amp;xpid=3YlGNIJ7Pt2_7&amp;th=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=c76a4698e0116d0acc2a8e373d41bbe9&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">☕</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0DK8YPGYJ</p>
+          <h3>NYRWANA Christmas Ceramic Coffee Mug</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/NYRWANA-Coffee-Christmas-Birthday-Ceramic/dp/B0DK8YPGYJ?dib=eyJ2IjoiMSJ9.3O-7Ph9qqysdHNCTWTjxAt34X4BV_VZmcHvo6NTQN8iF_pSIe1W4Bx_Dy-YEbrUynsZIqLhTfQI2YMGWbs2PUw.GG1Uc69cPumHsREGh0X7BIqIdHHMqmjKyCR0SfTG7GI&amp;dib_tag=se&amp;keywords=aesthetic%2Bchristmas%2Bcups%2Bset&amp;qid=1796851965&amp;sr=97-spons&amp;xpid=3YlGNIJ7Pt2_7&amp;aref=ohiW3ayych&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9hdGZfbmV4dA&amp;th=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=af8dc417a2b211cb0bc47feb3ebfb2f9&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🍵</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0FHPR48FL</p>
+          <h3>QSHI Studio Aesthetic Ceramic Mug</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/QSHI-Studio-Ceramic-Mug-Aesthetic/dp/B0FHPR48FL?dib=eyJ2IjoiMSJ9.3O-7Ph9qqysdHNCTWTjxAt34X4BV_VZmcHvo6NTQN8iF_pSIe1W4Bx_Dy-YEbrUynsZIqLhTfQI2YMGWbs2PUw.GG1Uc69cPumHsREGh0X7BIqIdHHMqmjKyCR0SfTG7GI&amp;dib_tag=se&amp;keywords=aesthetic%2Bchristmas%2Bcups%2Bset&amp;qid=1796851965&amp;sr=101-spons&amp;xpid=3YlGNIJ7Pt2_7&amp;aref=ZO7qUir0y2&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9hdGZfbmV4dA&amp;th=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=d80924533487428cc16a8a68ed2199b0&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🎁</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0DPDVG7W3</p>
+          <h3>WEAVING HOMES Handmade Christmas Gift</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/WEAVING-HOMES-Christmas-Handmade-Anniversary/dp/B0DPDVG7W3?content-id=amzn1.sym.d6c46d32-faf6-4221-a57b-bc8aa52a7943%3Aamzn1.sym.d6c46d32-faf6-4221-a57b-bc8aa52a7943&amp;cv_ct_cx=aesthetic%2Bchristmas%2Bcups%2Bset&amp;keywords=aesthetic%2Bchristmas%2Bcups%2Bset&amp;pd_rd_i=B0DPDVG7W3&amp;pd_rd_r=cf8794fd-6046-4535-b1ca-6c3ccd9ff754&amp;pd_rd_w=eEtji&amp;pd_rd_wg=ixgnp&amp;pf_rd_p=d6c46d32-faf6-4221-a57b-bc8aa52a7943&amp;pf_rd_r=7T7QKYJEWTRTCNHRJAQ8&amp;qid=1796851965&amp;sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&amp;sr=1-99-2ec22325-1003-449d-8aaf-c0bcc24717ae-spons&amp;xpid=3YlGNIJ7Pt2_7&amp;aref=qX9bY5o2DH&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&amp;th=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=68340dcfdcbb1e70105617cf2fd401bf&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🍓</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0HDP1T9D3</p>
+          <h3>MUKSI Strawberry Heart Cup Set</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/MUKSI-Strawberry-Heart-Cup-Set/dp/B0HDP1T9D3?dib=eyJ2IjoiMSJ9.b65n0GIgDRitgPsr3S49gmEnzH4ZYNJIS62NkanRgiVc_Uo4u-WNncxTmlKrKKjv5MuPo3aW-osJ_0g2P4fsNAeMSljRHHd6SO7YZqFxrRdU1EKw5nEZ1iwkH6LdRFCRA_x2qZwTdljBFqrYXJw9p0F7hwfZX1BW_g0y4qR8qMPTQwwQYjwMmaY2KdviD4dS4Zp9VOOAvXx8HOGwzd51iVMKAsGpSjeDFZ-szfxaQhIKsnZN9h7wGTZU7STU71LaGk3t3angK43sNGWMu1WKo48Ehd1q_DbySBw4iURivEE.E9RDL4ASnxfofCeuCSW2uG-MaHd-5M-1xnFwzheMT00&amp;dib_tag=se&amp;keywords=aesthetic+christmas+cups+set&amp;qid=1796852171&amp;sr=161&amp;xpid=3YlGNIJ7Pt2_7&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=638efd8532e117199b4657c5b20c71dc&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🌸</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0GPVBDZHF</p>
+          <h3>Nestasia Double-Wall Flower Glass – 180 ml</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/Nestasia-Double-Glass-Flowers-180ml/dp/B0GPVBDZHF?dib=eyJ2IjoiMSJ9.b65n0GIgDRitgPsr3S49gmEnzH4ZYNJIS62NkanRgiVc_Uo4u-WNncxTmlKrKKjv5MuPo3aW-osJ_0g2P4fsNAeMSljRHHd6SO7YZqFxrRdU1EKw5nEZ1iwkH6LdRFCRA_x2qZwTdljBFqrYXJw9p0F7hwfZX1BW_g0y4qR8qMPTQwwQYjwMmaY2KdviD4dS4Zp9VOOAvXx8HOGwzd51iVMKAsGpSjeDFZ-szfxaQhIKsnZN9h7wGTZU7STU71LaGk3t3angK43sNGWMu1WKo48Ehd1q_DbySBw4iURivEE.E9RDL4ASnxfofCeuCSW2uG-MaHd-5M-1xnFwzheMT00&amp;dib_tag=se&amp;keywords=aesthetic%2Bchristmas%2Bcups%2Bset&amp;qid=1796852171&amp;sr=165-spons&amp;xpid=3YlGNIJ7Pt2_7&amp;aref=62GNbx5lA6&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&amp;th=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=ed53a406d1dd0fe3eddd813a752f5d74&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🍫</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0DPJ66ZZ2</p>
+          <h3>Chocolate Gingerbread Prosperity Gift</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/Chocolate-Gingerbread-Prosperity-Christmas-Corporate/dp/B0DPJ66ZZ2?crid=3RV8UBHFP80IL&amp;dib=eyJ2IjoiMSJ9.rvpi6jTwCkYpOpUg6OBI8_1arfj3KaPRhk3klfdTKw3-n-jkRCpzDeyJ1CJQc3e4oX1t-vi6eFJm85d4JjxONcgeNL2NnvTMH9VxFkTsmousmFsHAXIf7zUX5Hj7-qvazTwcHXvai39cllvUCcwRW6dSASY0yJmoa7N5TqsqCGEbSXfz9rj1Aek61NOwZ_jE3IHIN4z365QbIEIcSeU3sRDd0MmU-tqupJwjL6_1jl2eX-x-Btg9cvVC3sHLmzmFupQZcd8IP4pOcv2VscJ4oFUJWz2fwsn4vdQYwK7XMpk.V3223iXVx196h_tHfPxWBJDnEYnk5G3v4faemsOo0uA&amp;dib_tag=se&amp;keywords=premium%2Bchristmas%2Bgifts&amp;qid=1796852350&amp;sprefix=premium%2Bchristmas%2Bgift%2Caps%2C1637&amp;sr=7&amp;th=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=75a06ae5cd4d25f3756b03b0004eff68&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🍬</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0GNSM13R9</p>
+          <h3>GIFT STUDIO COM Truffles &amp; Coasters Gift Briefcase</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/GIFT-STUDIO-COM-Truffles-Coasters-Briefcase/dp/B0GNSM13R9?crid=3RV8UBHFP80IL&amp;dib=eyJ2IjoiMSJ9.rvpi6jTwCkYpOpUg6OBI8_1arfj3KaPRhk3klfdTKw3-n-jkRCpzDeyJ1CJQc3e4oX1t-vi6eFJm85d4JjxONcgeNL2NnvTMH9VxFkTsmousmFsHAXIf7zUX5Hj7-qvazTwcHXvai39cllvUCcwRW6dSASY0yJmoa7N5TqsqCGEbSXfz9rj1Aek61NOwZ_jE3IHIN4z365QbIEIcSeU3sRDd0MmU-tqupJwjL6_1jl2eX-x-Btg9cvVC3sHLmzmFupQZcd8IP4pOcv2VscJ4oFUJWz2fwsn4vdQYwK7XMpk.V3223iXVx196h_tHfPxWBJDnEYnk5G3v4faemsOo0uA&amp;dib_tag=se&amp;keywords=premium+christmas+gifts&amp;qid=1796852350&amp;sprefix=premium+christmas+gift%2Caps%2C1637&amp;sr=8-13-spons&amp;aref=AJDpyxeGek&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&amp;psc=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=92b8844fe39a41290c98ef6bb3a41dc4&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🍪</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0G4N4HCMY</p>
+          <h3>GIFT STUDIO COM Christmas Extravaganza Gingerbread Gift</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/GIFT-STUDIO-COM-Christmas-Extravaganza-Gingerbread/dp/B0G4N4HCMY?crid=3RV8UBHFP80IL&amp;dib=eyJ2IjoiMSJ9.rvpi6jTwCkYpOpUg6OBI8_1arfj3KaPRhk3klfdTKw3-n-jkRCpzDeyJ1CJQc3e4oX1t-vi6eFJm85d4JjxONcgeNL2NnvTMH9VxFkTsmousmFsHAXIf7zUX5Hj7-qvazTwcHXvai39cllvUCcwRW6dSASY0yJmoa7N5TqsqCGEbSXfz9rj1Aek61NOwZ_jE3IHIN4z365QbIEIcSeU3sRDd0MmU-tqupJwjL6_1jl2eX-x-Btg9cvVC3sHLmzmFupQZcd8IP4pOcv2VscJ4oFUJWz2fwsn4vdQYwK7XMpk.V3223iXVx196h_tHfPxWBJDnEYnk5G3v4faemsOo0uA&amp;dib_tag=se&amp;keywords=premium+christmas+gifts&amp;qid=1796852350&amp;sprefix=premium+christmas+gift%2Caps%2C1637&amp;sr=8-21-spons&amp;aref=bXWmn9PUWu&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&amp;psc=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=93fe0137bae571947bca10b7d60e4265&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🎅</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0G4R99QGX</p>
+          <h3>GIFT STUDIO COM Christmas Extravaganza Gingerbread Gift</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/GIFT-STUDIO-COM-Christmas-Extravaganza-Gingerbread/dp/B0G4R99QGX?crid=3RV8UBHFP80IL&amp;dib=eyJ2IjoiMSJ9.zSOnaIXNKBWSFylpAyvaBNlRyC7nM6WOYgjAw2-hXK2rdbvp0OBhyOPX7twhmF8bRFahmPAybs8dKd9Gcl4r9uASyetYO-wFV2vfUM7zm8X2yJ5Erdc5LeUMDaM_IcFMI4RkkQiN7MT402fq9RQYsOArTsbmZ-QskMGBfaZSwGfWOOYW0UOk9C0-754nZCro16Zhy-IP-5rue-03FctfRfOZPahXjRRW3RDfYP3u_bYlcK2v9PPGOIRQ8zvuKHSuJis5Nn9uiq0FiSeY-Ig-jioqo4zMKUE99a6UgIpbh14.qNKrVNYpLr-MelyTtTXc2OoXxxQLUSZDgbFu-rHSMHs&amp;dib_tag=se&amp;keywords=premium+christmas+gifts&amp;qid=1796852567&amp;sprefix=premium+christmas+gift%2Caps%2C1637&amp;sr=60-spons&amp;xpid=6QVoUKqoh7ymB&amp;aref=RYTisWig2Q&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&amp;psc=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=ae91a763c3b55a18fcab09aa8e7c562c&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+
+      <article class="christmas-product">
+        <div class="christmas-art" aria-hidden="true">🍒</div>
+        <div class="christmas-product-info">
+          <p class="product-category">THE FESTIVE FINDS · B0HTBJV33F</p>
+          <h3>GIFT STUDIO COM Christmas Cranberry Corporate Gift</h3>
+          <p class="product-note">A cute little find for your Christmas gifting list.</p>
+          <a href="https://www.amazon.in/GIFT-STUDIO-COM-Christmas-Cranberry-Corporate/dp/B0HTBJV33F?crid=3RV8UBHFP80IL&amp;dib=eyJ2IjoiMSJ9.zSOnaIXNKBWSFylpAyvaBNlRyC7nM6WOYgjAw2-hXK2rdbvp0OBhyOPX7twhmF8bRFahmPAybs8dKd9Gcl4r9uASyetYO-wFV2vfUM7zm8X2yJ5Erdc5LeUMDaM_IcFMI4RkkQiN7MT402fq9RQYsOArTsbmZ-QskMGBfaZSwGfWOOYW0UOk9C0-754nZCro16Zhy-IP-5rue-03FctfRfOZPahXjRRW3RDfYP3u_bYlcK2v9PPGOIRQ8zvuKHSuJis5Nn9uiq0FiSeY-Ig-jioqo4zMKUE99a6UgIpbh14.qNKrVNYpLr-MelyTtTXc2OoXxxQLUSZDgbFu-rHSMHs&amp;dib_tag=se&amp;keywords=premium+christmas+gifts&amp;qid=1796852567&amp;sprefix=premium+christmas+gift%2Caps%2C1637&amp;sr=61-spons&amp;xpid=6QVoUKqoh7ymB&amp;aref=U0B0wvxQhz&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&amp;psc=1&amp;linkCode=ll2&amp;tag=pocketboostfi-21&amp;linkId=5883dd8301b72a80233ad902fd49b0b9&amp;ref_=as_li_ss_tl" class="shop-button" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="christmas-disclosure">
+      As an Amazon Associate I earn from qualifying purchases.
+    </p>
   </section>
 
   <section id="collection">
@@ -516,6 +827,7 @@
   <div class="brand">BASKE’S STYLE FILE</div>
   <p>YOUR CURATED WORLD OF FASHION, BEAUTY &amp; LIFESTYLE</p>
   <p>© 2026 BASKE’S STYLE FILE. ALL RIGHTS RESERVED.</p>
+  <p>As an Amazon Associate I earn from qualifying purchases.</p>
 </footer>
 
 </body>
