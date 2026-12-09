@@ -467,6 +467,20 @@
       .christmas-banner { margin: 35px 5% 20px; padding: 42px 18px; }
     }
 
+
+    /* BASKE'S STYLE FILE — curated Amazon fashion edit */
+    .curated-shop-note { text-align:center; color:#75685a; font:13px/1.7 Arial,sans-serif; margin:0 auto 24px; max-width:680px; }
+    .curated-shop-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; }
+    .curated-shop-card { background:#fffdf9; border:1px solid #e9dfd1; text-align:center; padding:26px 20px; display:flex; flex-direction:column; min-height:245px; }
+    .curated-shop-art { min-height:82px; display:grid; place-items:center; background:linear-gradient(135deg,#f7eee8,#eee3d5); color:#8a6b50; font:12px Arial,sans-serif; letter-spacing:3px; margin-bottom:18px; }
+    .curated-shop-card .product-category { font:10px Arial,sans-serif; letter-spacing:2px; color:#9b805f; }
+    .curated-shop-card h3 { font:18px Georgia,serif; font-weight:normal; color:#29211d; line-height:1.35; margin:10px 0 18px; }
+    .curated-shop-card .shop-button { display:inline-block; margin-top:auto; text-decoration:none; }
+    .curated-shop-disclosure { text-align:center; color:#7d7266; font:11px/1.6 Arial,sans-serif; margin-top:22px; }
+    .hero-photo-link { display:block; width:100%; height:100%; cursor:pointer; }
+    .hero-photo-link:focus-visible { outline:3px solid #b99b72; outline-offset:4px; }
+    @media(max-width:800px) { .curated-shop-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:480px) { .curated-shop-grid { grid-template-columns:1fr; } }
   </style>
 </head>
 
@@ -495,7 +509,9 @@
 <main>
 
   <div class="hero" id="home">
-    <div class="hero-photo hero-photo-one"></div>
+    <div class="hero-photo hero-photo-one">
+      <a class="hero-photo-link" href="#curated-edit" aria-label="Shop the curated fashion edit"></a>
+    </div>
 
     <div class="hero-content">
       <small>THE ART OF EVERYDAY LUXURY</small>
@@ -749,6 +765,46 @@
   </section>
 
   <section id="collection">
+    <div id="curated-edit" class="section-heading">
+      <small>BASKE’S STYLE FILE · HANDPICKED WITH LOVE</small>
+      <h2>The Curated Fashion Edit</h2>
+      <p>Five lovely finds to add a little extra style to your day.</p>
+    </div>
+    <p class="curated-shop-note">Tap SHOP NOW to view each selected item on Amazon. Prices and availability may change.</p>
+    <div class="curated-shop-grid">
+      <article class="curated-shop-card">
+        <div class="curated-shop-art" aria-hidden="true">THE PARTY EDIT</div>
+        <p class="product-category">GAP · DRESS</p>
+        <h3>GAP Women’s Round Sequin Dress</h3>
+        <a class="shop-button" href="https://www.amazon.in/dp/B0FFGN1X62?tag=pocketboostfi-21" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+      </article>
+      <article class="curated-shop-card">
+        <div class="curated-shop-art" aria-hidden="true">THE DETAIL EDIT</div>
+        <p class="product-category">GAP · EMBELLISHED TOP</p>
+        <h3>GAP Women’s Boat Neck Relaxed Embellished Top</h3>
+        <a class="shop-button" href="https://www.amazon.in/dp/B0FFGJCN4C?tag=pocketboostfi-21" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+      </article>
+      <article class="curated-shop-card">
+        <div class="curated-shop-art" aria-hidden="true">YOUR NEXT FIND</div>
+        <p class="product-category">CURATED FIND · 03</p>
+        <h3>A Little Style Surprise</h3>
+        <a class="shop-button" href="https://www.amazon.in/dp/B0F1YZ4ZVD?tag=pocketboostfi-21" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+      </article>
+      <article class="curated-shop-card">
+        <div class="curated-shop-art" aria-hidden="true">THE FEMME EDIT</div>
+        <p class="product-category">BERRYLUSH · DRESS</p>
+        <h3>Berrylush Sweetheart Neck Sleeveless Ruffled Dress</h3>
+        <a class="shop-button" href="https://www.amazon.in/dp/B0F79X7S3V?tag=pocketboostfi-21" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+      </article>
+      <article class="curated-shop-card">
+        <div class="curated-shop-art" aria-hidden="true">THE POWER LOOK</div>
+        <p class="product-category">STYLI · BLAZER</p>
+        <h3>Styli Women’s Blazer Dress</h3>
+        <a class="shop-button" href="https://www.amazon.in/dp/B0FHK59YZQ?tag=pocketboostfi-21" target="_blank" rel="nofollow sponsored noopener">SHOP NOW</a>
+      </article>
+    </div>
+    <p class="curated-shop-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+
     <div class="section-heading">
       <small>HANDPICKED FOR YOU</small>
       <h2>The Style Files</h2>
