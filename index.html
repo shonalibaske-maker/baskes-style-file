@@ -481,6 +481,27 @@
     .hero-photo-link:focus-visible { outline:3px solid #b99b72; outline-offset:4px; }
     @media(max-width:800px) { .curated-shop-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(max-width:480px) { .curated-shop-grid { grid-template-columns:1fr; } }
+
+    /* BASKE ORIGINALS product showcase */
+    .own-label-section { padding: 64px 5%; background: #fbf8f3; }
+    .own-label-intro { max-width: 720px; margin: 0 auto 34px; text-align: center; }
+    .own-label-intro small { letter-spacing: 3px; color: #98764d; font-size: 11px; }
+    .own-label-intro h2 { font-family: Georgia,serif; font-size: clamp(30px,4vw,44px); font-weight: 400; margin: 12px 0; color: #211b18; }
+    .own-label-intro p { color: #766b62; line-height: 1.7; }
+    .own-product { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr .85fr; gap: 42px; align-items: start; }
+    .own-gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+    .own-gallery img { display:block; width:100%; aspect-ratio: 3/4; object-fit: cover; background:#eee7df; }
+    .own-product-info { padding: 16px 0; }
+    .own-product-kicker { color:#9b7951; font-size:11px; letter-spacing:2px; }
+    .own-product-info h3 { font-family:Georgia,serif; font-size:clamp(28px,3vw,38px); line-height:1.15; font-weight:400; margin:12px 0; color:#211b18; }
+    .own-product-price { font-size:25px; color:#211b18; margin:14px 0 6px; }
+    .own-product-note { color:#766b62; line-height:1.7; font-size:14px; }
+    .own-product-perks { border-top:1px solid #e6ddd2; border-bottom:1px solid #e6ddd2; padding:16px 0; margin:20px 0; color:#554a41; font-size:13px; line-height:2; }
+    .own-size-label { display:block; font-size:12px; letter-spacing:1.5px; margin:18px 0 10px; color:#554a41; }
+    .own-size-options { display:flex; flex-wrap:wrap; gap:9px; }
+    .own-size-options span { border:1px solid #b9a58e; min-width:44px; text-align:center; padding:10px 13px; color:#4a3d32; font-size:13px; }
+    .own-product-status { margin-top:18px; padding:13px 15px; background:#f0e8dd; color:#5f5144; font-size:12px; line-height:1.6; }
+    @media(max-width:760px) { .own-product { grid-template-columns:1fr; gap:20px; } .own-product-info { padding-top:0; } }
   </style>
 </head>
 
@@ -503,6 +524,7 @@
   <a href="#categories">CATEGORIES</a>
   <a href="#collection">COLLECTION</a>
   <a href="#christmas-gifts">CHRISTMAS GIFTS</a>
+  <a href="#own-label">BASKE ORIGINALS</a>
   <a href="#about">OUR STORY</a>
 </nav>
 
@@ -862,6 +884,33 @@
       </article>
 
     </div>
+  </section>
+
+
+  <section class="own-label-section" id="own-label">
+    <div class="own-label-intro">
+      <small>THE BASKE ORIGINALS EDIT</small>
+      <h2>Meet Your New Power Dress.</h2>
+      <p>Statement style, made to turn heads. Discover the first original piece from BASKE’S STYLE FILE.</p>
+    </div>
+    <article class="own-product">
+      <div class="own-gallery" aria-label="BASKE’S Boss Babe Blazer Dress photo gallery">
+        <img src="assets/IMG_2892.jpeg" alt="Boss Babe Blazer Dress — full front view">
+        <img src="assets/IMG_2893.jpeg" alt="Boss Babe Blazer Dress — front pose">
+        <img src="assets/IMG_2894.jpeg" alt="Boss Babe Blazer Dress — close-up detail">
+        <img src="assets/IMG_2895.jpeg" alt="Boss Babe Blazer Dress — back view">
+      </div>
+      <div class="own-product-info">
+        <div class="own-product-kicker">BASKE’S STYLE FILE · ORIGINAL</div>
+        <h3>BASKE’S BOSS BABE BLAZER DRESS</h3>
+        <div class="own-product-price">₹2,499</div>
+        <p class="own-product-note">A bold red blazer mini dress for your main-character moments.</p>
+        <div class="own-product-perks">✓ Free delivery across India<br>✓ Sizes S, M, L &amp; XL<br>✓ Original product photos</div>
+        <span class="own-size-label">AVAILABLE SIZES</span>
+        <div class="own-size-options" aria-label="Available sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+        <div class="own-product-status">Online ordering and secure UPI/Razorpay checkout are the next setup stage. This product preview is not accepting live orders or payments yet.</div>
+      </div>
+    </article>
   </section>
 
   <section class="story" id="about">
